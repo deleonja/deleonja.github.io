@@ -6,10 +6,9 @@ translation_url: /es/ia/
 author_profile: true
 ---
 
-## AI personal statement
+Here I openly share how I use AI in research so others can apply these practices in their own work. I believe that sharing how we use AI can help us establish good practices together.
 
-I am in favor of the usage of AI in scientific research, particularly, in physics. These times are uncertain, for sure, but at the same time it is exciting how much progress we can make. I share the same opinion as Antoine Tilloy: we scientists are [dragon riders](https://atilloy.com/2026/11/16/the-short-age-of-dragon-riders/) for the time being. I firmly believe that we are still, as of November 2026, the ones who come up with interesting questions and give value to AI's output (it can solve hardcore analytics and numerics, but it is still our personal taste that guides how we sell the most appropriate story and the conclusions drawn).
-
-## News
-
-I'm thrilled that Google has granted me access to their frontier AI models through Google Antigravity for six months starting mid-November 2026. This access is part of a Google initiative to make these models available to 10,000 scientists. [Official Google announcement](https://blog.google/intl/en-in/products/introducing-gemini-4-argon/).
+1. I prefer using Codex and Antigravity over ChatGPT and Gemini, respectively, because agentic work feels infinitely more useful and powerful. In fact, using it in the terminals feels really smooth: I just open a session within my working directory and it will automatically take up the context.
+2. I tune the specific model I use for the specific task. For copyediting directly in my TeX files or code reviewing, I typically choose GPT-6.1 Terra (low or medium), while I choose GPT-6.2 Sol (medium or high) for numerics or hard analytics. I reserve GPT-6.2 Astra for very specific and _hard_ questions.
+3. I use skills for automated workflows. Check [my GitHub repository of Codex skills](https://github.com/deleonja/codex-skills).
+4. I do not overthink my prompts. I think prompt engineering is no longer needed.

@@ -6,10 +6,9 @@ translation_url: /ai/
 author_profile: true
 ---
 
-## Reflexión personal sobre la IA
+Aquí comparto abiertamente mis propias prácticas de uso de la IA en la investigación para que otras personas puedan aplicarlas en su trabajo. Creo que, al compartir cómo usamos la IA, podemos establecer juntos buenas prácticas.
 
-Estoy a favor del uso de la IA en la investigación científica, particularmente, en la física. Estamos viviendo tiempos inciertos, sin duda. Sin embargo, es emocionante ver cuánto podemos avanzar la ciencia. Comparto la opinión de Antoine Tilloy de que, por ahora, los científicos que usamos IA somos [dragon riders](https://atilloy.com/2026/11/16/the-short-age-of-dragon-riders/). Creo firmemente que, a noviembre de 2026, seguimos siendo nosotros quienes planteamos las preguntas interesantes y le damos valor a los resultados de la IA. Es cierto que la IA puede hacer cálculos analíticos y numéricos difíciles, pero sigue siendo nuestro gusto personal el que guía cómo vendemos la historia más adecuada y las conclusiones que extraemos.
-
-## Novedades
-
-Estoy emocionado de que Google me haya dado acceso a sus modelos de IA de frontera a través de Google Antigravity durante seis meses, a partir de mediados de noviembre de 2026. Este acceso forma parte de una iniciativa de Google para poner estos modelos a disposición de 10 000 científicos. [Anuncio oficial de Google](https://blog.google/intl/en-in/products/introducing-gemini-4-argon/).
+1. Prefiero usar Codex y Antigravity en lugar de ChatGPT y Gemini, respectivamente, porque el trabajo con agentes me parece infinitamente más útil y poderoso. De hecho, usarlos en las terminales es muy fluido: abro una sesión en mi directorio de trabajo y automáticamente toma el contexto.
+2. Ajusto el modelo específico que uso a cada tarea. Para corregir estilo directamente en mis archivos TeX o revisar código, normalmente elijo GPT-6.1 Terra (bajo o medio), mientras que para cálculos numéricos o análisis difíciles elijo GPT-6.2 Sol (medio o alto). Reservo GPT-6.2 Astra para preguntas muy específicas y _difíciles_.
+3. Uso skills para flujos de trabajo automatizados. Puedes consultar [mi repositorio de skills para Codex en GitHub](https://github.com/deleonja/codex-skills).
+4. No pienso demasiado mis prompts. Creo que la ingeniería de prompts ya no es necesaria.
