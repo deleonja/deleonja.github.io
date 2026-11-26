@@ -13,22 +13,26 @@ redirect_from:
 
 I am a Physics PhD candidate at [Instituto de Física](https://www.fisica.unam.mx/?lang=en) of UNAM working in [Prof. Carlos Pineda's group](https://gioc.fisica.unam.mx/). 
 
+# News
+
+I'm thrilled that Google has granted me access to their frontier AI models through Google Antigravity for six months starting mid-November 2026. This access is part of a Google initiative to make these models available to 10,000 scientists. [Official Google announcement](https://blog.google/intl/en-in/products/introducing-gemini-4-argon/).
+
+I am in favor of the usage of AI in scientific research, particularly, in physics. These times are uncertain, for sure, but at the same time it is exciting how much progress we can make. I share the same opinion as Antoine Tilloy: we scientists are [dragon riders](https://atilloy.com/2026/11/16/the-short-age-of-dragon-riders/) for the time being. I firmly believe that we are still, as of November 2026, the ones who come up with interesting questions and give value to AI's output (it can solve hardcore analytics and numerics, but it is still our personal taste that guides how we sell the most appropriate story and the conclusions drawn).
+
 # Research interests
 
-My research explores: 
+My research orbits around:
 
-- Quantum state texture
+- The resource theory of quantum-state texture
 - Quantum chaos
 - Quantum walks
 - Quantum channels (e.g. Pauli channels and arbitrary-dimensional generalizations)
-
-I am also interested in the interplay and intersections between these areas.
 
 See the [list of my research articles](/research/).
 
 # Contact
 
-Reach out at <deleongarrido.jose@gmail.com>
+<deleongarrido.jose@gmail.com>
 
 <!-- This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template! 
 
