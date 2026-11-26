@@ -37,6 +37,9 @@ main_en:
   #- title: "Guide"
   #  url: /markdown/
 
+  - title: "AI"
+    url: /ai/
+
 main_es:
   - title: "Investigación"
     url: /es/investigacion/
@@ -46,3 +49,6 @@ main_es:
 
   - title: "Docencia"
     url: /es/docencia/
+
+  - title: "IA"
+    url: /es/ia/
